@@ -1,0 +1,1786 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a944bee5eacd49ebb3f8af24eb944f6, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: 
+  offlineCapSeconds: 28800
+  realms:
+  - id: douqi
+    displayName: 斗气大陆
+    energyDisplayName: 斗气
+    stageNames:
+    - 斗气
+    - 斗者
+    - 斗师
+    - 斗灵
+    - 斗王
+    - 斗皇
+    - 斗宗
+    - 斗尊
+    - 斗圣
+    - 斗帝
+    baseEnergyPerSec: 1
+    baseGoldPerSec: 0.2
+    basePowerPerSec: 0.6
+    perSecGrowth: 1.08
+    baseCost: 15
+    levelGrowth: 1.125
+    stageBreakMultiplier: 3.5
+    stageTierMultipliers:
+    - 1
+    - 1.6
+    - 2.4
+    - 3.6
+    - 5.4
+    - 8
+    - 11.5
+    - 16.5
+    - 23.5
+    - 33
+    subLevelPenaltySlope: 0.02
+    lateStageMultipliers:
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1
+    - 1.3
+    - 1.6
+    - 1.6
+    featureDefinitions:
+    - id: martial
+      displayName: 武学
+      unlockStageIndex: 0
+      unlockSubLevel: 2
+      entries:
+      - name: 青元功
+        effect: 初入斗气的基础功法，稳固根基
+        costHint: 解锁后可用金币与斗气升级
+        skillId: martial_qyg
+        unlockStageIndex: 0
+        unlockSubLevel: 2
+      - name: 玄风游龙诀
+        effect: 借玄风游走经脉，提升吐纳效率
+        costHint: 同步消耗金币/斗气
+        skillId: martial_xfylj
+        unlockStageIndex: 1
+        unlockSubLevel: 1
+      - name: 焚诀
+        effect: 引异火燃体，爆发式吸收斗气
+        costHint: 同步消耗金币/斗气
+        skillId: martial_fj
+        unlockStageIndex: 2
+        unlockSubLevel: 1
+      - name: 青天化龙诀
+        effect: 龙吟覆体，加速斗气与战斗力蜕变
+        costHint: 同步消耗金币/斗气
+        skillId: martial_qthlj
+        unlockStageIndex: 3
+        unlockSubLevel: 1
+      - name: 大日雷体
+        effect: 雷霆炼体，凝聚金钱与战斗力
+        costHint: 同步消耗金币/斗气
+        skillId: martial_drlt
+        unlockStageIndex: 4
+        unlockSubLevel: 1
+      - name: 无相玄冥经
+        effect: 无相寒流化作灵泉，同时滋养财力
+        costHint: 同步消耗金币/斗气
+        skillId: martial_wxxmj
+        unlockStageIndex: 5
+        unlockSubLevel: 1
+      - name: 裂空斗罡篇
+        effect: 裂空罡风淬炼筋骨，暴涨战力
+        costHint: 同步消耗金币/斗气
+        skillId: martial_lkdgp
+        unlockStageIndex: 6
+        unlockSubLevel: 1
+      - name: 九曜星辰谱
+        effect: 以星辰之力稳定资源增益
+        costHint: 同步消耗金币/斗气
+        skillId: martial_jyscp
+        unlockStageIndex: 7
+        unlockSubLevel: 1
+      - name: 一气化三清
+        effect: 一念三清，气海爆发式扩张
+        costHint: 同步消耗金币/斗气
+        skillId: martial_yqhss
+        unlockStageIndex: 8
+        unlockSubLevel: 1
+      - name: 太虚帝印经
+        effect: 帝印镇压天地，带来极致收益
+        costHint: 同步消耗金币/斗气
+        skillId: martial_txdij
+        unlockStageIndex: 9
+        unlockSubLevel: 1
+    - id: battleArt
+      displayName: 斗技
+      unlockStageIndex: 0
+      unlockSubLevel: 4
+      entries:
+      - name: 炎影游龙掌
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_yylz
+        unlockStageIndex: 1
+        unlockSubLevel: 1
+      - name: 狂狮碎岳拳
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_kssyq
+        unlockStageIndex: 2
+        unlockSubLevel: 1
+      - name: 霸王裂天斧
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_bawltf
+        unlockStageIndex: 3
+        unlockSubLevel: 1
+      - name: 雷罡破星斩
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_lgpzz
+        unlockStageIndex: 4
+        unlockSubLevel: 1
+      - name: 星辰陨落术
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_xcyls
+        unlockStageIndex: 5
+        unlockSubLevel: 1
+      - name: 青凰焚羽诀
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_qhfyj
+        unlockStageIndex: 6
+        unlockSubLevel: 1
+      - name: 九霄龙吟破
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_jxlyp
+        unlockStageIndex: 7
+        unlockSubLevel: 1
+      - name: 神凰镇界枪
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_shzjq
+        unlockStageIndex: 8
+        unlockSubLevel: 1
+      - name: 太虚寂灭掌
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_txjmz
+        unlockStageIndex: 9
+        unlockSubLevel: 1
+      - name: 帝焱覆天式
+        effect: ''
+        costHint: 升级消耗斗气与金币
+        skillId: battle_dyfts
+        unlockStageIndex: 9
+        unlockSubLevel: 5
+    - id: flame
+      displayName: 异火
+      unlockStageIndex: 2
+      unlockSubLevel: 1
+      entries:
+      - name: 青莲地心火
+        effect: 异火初现，显著提升斗气与战力。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_qldxh
+        unlockStageIndex: 2
+        unlockSubLevel: 1
+      - name: 陨落心炎
+        effect: 灼心之炎让斗气爆发得更猛烈。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_ylxy
+        unlockStageIndex: 2
+        unlockSubLevel: 5
+      - name: 海心焰
+        effect: 海底灵焰平衡资源与战力。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_hxy
+        unlockStageIndex: 3
+        unlockSubLevel: 1
+      - name: 骨灵冷火
+        effect: 冷冽火焰稳定吸纳效率。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_gllh
+        unlockStageIndex: 3
+        unlockSubLevel: 5
+      - name: 三千焱炎火
+        effect: 三火合一，让战斗力成倍跃升。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_sqyyh
+        unlockStageIndex: 4
+        unlockSubLevel: 2
+      - name: 金帝焚天炎
+        effect: 金帝炎灼烧天地，兼顾财富累积。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_jdfth
+        unlockStageIndex: 4
+        unlockSubLevel: 7
+      - name: 虚无吞炎
+        effect: 吞噬万物的异火提供爆炸式提升。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_xwty
+        unlockStageIndex: 5
+        unlockSubLevel: 3
+      - name: 九幽金祖炎
+        effect: 九幽之火同时扩张斗气与战力上限。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_jiuyou
+        unlockStageIndex: 6
+        unlockSubLevel: 1
+      - name: 红莲业火
+        effect: 业火燃尽杂质，带来庞大的增幅。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_hlyh
+        unlockStageIndex: 7
+        unlockSubLevel: 1
+      - name: 净莲妖火
+        effect: 以最纯粹的异火洗练全身。
+        costHint: 升级消耗金币与斗气
+        skillId: flame_jlyh
+        unlockStageIndex: 8
+        unlockSubLevel: 1
+    - id: sect
+      displayName: 门派
+      unlockStageIndex: 4
+      unlockSubLevel: 1
+      entries:
+      - name: 青木外门
+        effect: 青木外门敛财固本
+        costHint: 升级消耗金币与斗气
+        skillId: sect_qmwm
+        unlockStageIndex: 4
+        unlockSubLevel: 1
+      - name: 赤炎内门
+        effect: 内门火阵提升战斗力
+        costHint: 升级消耗金币与斗气
+        skillId: sect_cynm
+        unlockStageIndex: 4
+        unlockSubLevel: 6
+      - name: 太玄护法
+        effect: 护法长老稳固灵脉
+        costHint: 升级消耗金币与斗气
+        skillId: sect_txhf
+        unlockStageIndex: 5
+        unlockSubLevel: 1
+      - name: 镇岳堂
+        effect: 镇岳堂灵阵强盛斗气
+        costHint: 升级消耗金币与斗气
+        skillId: sect_zyt
+        unlockStageIndex: 5
+        unlockSubLevel: 6
+      - name: 七星长老
+        effect: 七星长老统御财权
+        costHint: 升级消耗金币与斗气
+        skillId: sect_qxzl
+        unlockStageIndex: 6
+        unlockSubLevel: 1
+      - name: 龙象法坛
+        effect: 法坛祭炼提升吸纳
+        costHint: 升级消耗金币与斗气
+        skillId: sect_lxft
+        unlockStageIndex: 6
+        unlockSubLevel: 6
+      - name: 天罡堂主
+        effect: 堂主号令全面增幅
+        costHint: 升级消耗金币与斗气
+        skillId: sect_tgtz
+        unlockStageIndex: 7
+        unlockSubLevel: 1
+      - name: 玄天太上
+        effect: 太上长老赐下重赏
+        costHint: 升级消耗金币与斗气
+        skillId: sect_xtts
+        unlockStageIndex: 7
+        unlockSubLevel: 6
+      - name: 圣宗掌教
+        effect: 掌教亲授斗技秘法
+        costHint: 升级消耗金币与斗气
+        skillId: sect_szzj
+        unlockStageIndex: 8
+        unlockSubLevel: 2
+      - name: 万界道主
+        effect: 道主传承极限增幅
+        costHint: 升级消耗金币与斗气
+        skillId: sect_wjdz
+        unlockStageIndex: 9
+        unlockSubLevel: 1
+    - id: title
+      displayName: 头衔
+      unlockStageIndex: 7
+      unlockSubLevel: 1
+      entries:
+      - name: 百炼成尊
+        effect: 刚入斗尊的封号，战力稳步提升
+        costHint: 升级消耗金币与斗气
+        skillId: title_blcz
+        unlockStageIndex: 7
+        unlockSubLevel: 1
+      - name: 丹塔首席
+        effect: 丹塔试炼优胜，调度财源
+        costHint: 升级消耗金币与斗气
+        skillId: title_dtsx
+        unlockStageIndex: 7
+        unlockSubLevel: 3
+      - name: 力镇星陨
+        effect: 星陨试炼洗礼，星力护体
+        costHint: 升级消耗金币与斗气
+        skillId: title_lzxy
+        unlockStageIndex: 7
+        unlockSubLevel: 6
+      - name: 十转通圣
+        effect: 初入斗圣，十转大成
+        costHint: 升级消耗金币与斗气
+        skillId: title_szts
+        unlockStageIndex: 8
+        unlockSubLevel: 1
+      - name: 万象铭刻
+        effect: 万象副本铭刻三系增益
+        costHint: 升级消耗金币与斗气
+        skillId: title_wxmk
+        unlockStageIndex: 8
+        unlockSubLevel: 3
+      - name: 诸武精通
+        effect: 武学斗技异火共鸣
+        costHint: 升级消耗金币与斗气
+        skillId: title_zwjt
+        unlockStageIndex: 8
+        unlockSubLevel: 6
+      - name: 帝炎御万火
+        effect: 御使帝炎，吞吐万火
+        costHint: 升级消耗金币与斗气
+        skillId: title_dyywh
+        unlockStageIndex: 8
+        unlockSubLevel: 9
+      - name: 万古一帝
+        effect: 刚入斗帝即受万古加冕
+        costHint: 升级消耗金币与斗气
+        skillId: title_wgyd
+        unlockStageIndex: 9
+        unlockSubLevel: 1
+      - name: 玄渊道君
+        effect: 玄渊道韵庇护，平衡增幅
+        costHint: 升级消耗金币与斗气
+        skillId: title_xydj
+        unlockStageIndex: 9
+        unlockSubLevel: 5
+      - name: 斗气绝颠
+        effect: 斗气巅峰封号，全面增益
+        costHint: 升级消耗金币与斗气
+        skillId: title_dqjd
+        unlockStageIndex: 9
+        unlockSubLevel: 10
+    - id: inheritance
+      displayName: 传承
+      unlockStageIndex: 1
+      unlockSubLevel: 3
+      entries:
+      - name: 青黎家学
+        effect: 青黎一脉代代传授的筑基章程，令弟子气海沉稳。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_qingli
+        unlockStageIndex: 1
+        unlockSubLevel: 3
+      - name: 焚阳支脉
+        effect: 焚阳血在骨中燃烧，修行者宛如烈日淬体。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_fanyang
+        unlockStageIndex: 2
+        unlockSubLevel: 1
+      - name: 天凤血裔
+        effect: 天凤羽灵盘旋护体，灼焰驱散杂质与戾气。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_tianfeng
+        unlockStageIndex: 3
+        unlockSubLevel: 5
+      - name: 真龙骨脉
+        effect: 真龙遗骨融入经脉，筋骨间隐约传出龙吟。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_zhenlong
+        unlockStageIndex: 4
+        unlockSubLevel: 3
+      - name: 远古玄皇血
+        effect: 玄皇血在心口酝酿，呼吸间便能积蓄灵潮。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_xuanhuang
+        unlockStageIndex: 6
+        unlockSubLevel: 1
+      - name: 流云散修札
+        effect: 流云散修的手札记满荒野炼气的体悟。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_liuyun
+        unlockStageIndex: 1
+        unlockSubLevel: 5
+      - name: 天罡剑阙秘卷
+        effect: 天罡剑阙秘卷写尽剑宗运功与斗技奥义。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_tiangang
+        unlockStageIndex: 3
+        unlockSubLevel: 2
+      - name: 九星塔残页
+        effect: 九星塔残页闪烁星辉，连丹田灵潮也随之脉动。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_jiuxing
+        unlockStageIndex: 5
+        unlockSubLevel: 4
+      - name: 苍穹斗圣烙印
+        effect: 苍穹斗圣烙印贴附眉心，破界之时得斗圣意志相助。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_cangqiong
+        unlockStageIndex: 7
+        unlockSubLevel: 1
+      - name: 万域帝魂传承
+        effect: 万域帝魂在背后浮现，寂静中赐下最终祝福。
+        costHint: 升级消耗金币与斗气
+        skillId: inherit_manyu
+        unlockStageIndex: 9
+        unlockSubLevel: 3
+  flameSkills:
+  - id: flame_qldxh
+    displayName: 青莲地心火
+    description: 青莲地心孕出的至纯异火
+    flatQiBase: 4.5
+    flatGoldBase: 0.15
+    flatPowerBase: 20
+    flatGrowth: 1.35
+    pctQiBase: 0.0035
+    pctGoldBase: 0.00025
+    pctPowerBase: 0.0024
+    pctGrowth: 1.19
+    goldCostBase: 220
+    qiCostBase: 140
+    costGrowth: 1.34
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.05
+      goldPct: 0.006
+      powerPct: 0.03
+  - id: flame_ylxy
+    displayName: 陨落心炎
+    description: 陨落心炎灼烧经脉
+    flatQiBase: 6.2
+    flatGoldBase: 0.18
+    flatPowerBase: 35
+    flatGrowth: 1.35
+    pctQiBase: 0.004
+    pctGoldBase: 0.0003
+    pctPowerBase: 0.0028
+    pctGrowth: 1.2
+    goldCostBase: 380
+    qiCostBase: 240
+    costGrowth: 1.35
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.06
+      goldPct: 0.007
+      powerPct: 0.036
+  - id: flame_hxy
+    displayName: 海心焰
+    description: 海心焰平衡资源与战力
+    flatQiBase: 8.8
+    flatGoldBase: 0.28
+    flatPowerBase: 55
+    flatGrowth: 1.36
+    pctQiBase: 0.0046
+    pctGoldBase: 0.00045
+    pctPowerBase: 0.0033
+    pctGrowth: 1.2
+    goldCostBase: 620
+    qiCostBase: 420
+    costGrowth: 1.36
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.07
+      goldPct: 0.009
+      powerPct: 0.042
+  - id: flame_gllh
+    displayName: 骨灵冷火
+    description: 骨灵冷火稳固吸纳效率
+    flatQiBase: 12.5
+    flatGoldBase: 0.32
+    flatPowerBase: 70
+    flatGrowth: 1.36
+    pctQiBase: 0.0052
+    pctGoldBase: 0.0005
+    pctPowerBase: 0.0038
+    pctGrowth: 1.21
+    goldCostBase: 980
+    qiCostBase: 640
+    costGrowth: 1.37
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.08
+      goldPct: 0.011
+      powerPct: 0.048
+  - id: flame_sqyyh
+    displayName: 三千焱炎火
+    description: 三千焱炎火令战力暴涨
+    flatQiBase: 17
+    flatGoldBase: 0.4
+    flatPowerBase: 95
+    flatGrowth: 1.37
+    pctQiBase: 0.0058
+    pctGoldBase: 0.0006
+    pctPowerBase: 0.0045
+    pctGrowth: 1.22
+    goldCostBase: 1500
+    qiCostBase: 980
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.09
+      goldPct: 0.013
+      powerPct: 0.056
+  - id: flame_jdfth
+    displayName: 金帝焚天炎
+    description: 金帝焚天炎兼顾资源战力
+    flatQiBase: 22.5
+    flatGoldBase: 0.55
+    flatPowerBase: 130
+    flatGrowth: 1.38
+    pctQiBase: 0.0065
+    pctGoldBase: 0.00075
+    pctPowerBase: 0.0052
+    pctGrowth: 1.22
+    goldCostBase: 2200
+    qiCostBase: 1450
+    costGrowth: 1.39
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.1
+      goldPct: 0.016
+      powerPct: 0.065
+  - id: flame_xwty
+    displayName: 虚无吞炎
+    description: 虚无吞炎瞬间爆发
+    flatQiBase: 28.5
+    flatGoldBase: 0.68
+    flatPowerBase: 170
+    flatGrowth: 1.38
+    pctQiBase: 0.0073
+    pctGoldBase: 0.0009
+    pctPowerBase: 0.0062
+    pctGrowth: 1.23
+    goldCostBase: 3200
+    qiCostBase: 2100
+    costGrowth: 1.4
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.11
+      goldPct: 0.018
+      powerPct: 0.075
+  - id: flame_jiuyou
+    displayName: 九幽金祖炎
+    description: 九幽金祖炎加持斗气上限
+    flatQiBase: 36
+    flatGoldBase: 0.8
+    flatPowerBase: 220
+    flatGrowth: 1.39
+    pctQiBase: 0.0082
+    pctGoldBase: 0.001
+    pctPowerBase: 0.0072
+    pctGrowth: 1.23
+    goldCostBase: 4300
+    qiCostBase: 2800
+    costGrowth: 1.41
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.12
+      goldPct: 0.021
+      powerPct: 0.085
+  - id: flame_hlyh
+    displayName: 红莲业火
+    description: 红莲业火燃尽杂质
+    flatQiBase: 45
+    flatGoldBase: 0.95
+    flatPowerBase: 280
+    flatGrowth: 1.39
+    pctQiBase: 0.009
+    pctGoldBase: 0.0011
+    pctPowerBase: 0.0084
+    pctGrowth: 1.24
+    goldCostBase: 5600
+    qiCostBase: 3600
+    costGrowth: 1.42
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.13
+      goldPct: 0.024
+      powerPct: 0.095
+  - id: flame_jlyh
+    displayName: 净莲妖火
+    description: 净莲妖火洗练全身终极增幅
+    flatQiBase: 56
+    flatGoldBase: 1.1
+    flatPowerBase: 350
+    flatGrowth: 1.4
+    pctQiBase: 0.0105
+    pctGoldBase: 0.0013
+    pctPowerBase: 0.0098
+    pctGrowth: 1.24
+    goldCostBase: 7200
+    qiCostBase: 4600
+    costGrowth: 1.43
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.15
+      goldPct: 0.028
+      powerPct: 0.11
+  martialPowerPctPerLevel: 0.003
+  martialQiPctPerLevel: 0.001
+  martialGoldPctPerLevel: 0.001
+  martialSkills:
+  - id: martial_qyg
+    displayName: 青元功
+        flatQiBase: 1.2
+    flatGoldBase: 0.05
+    flatPowerBase: 0.15
+    flatGrowth: 1.32
+    pctQiBase: 0.002
+    pctGoldBase: 0
+    pctPowerBase: 0.0005
+    pctGrowth: 1.16
+    goldCostBase: 30
+    qiCostBase: 18
+    costGrowth: 1.32
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.02
+      goldPct: 0.005
+      powerPct: 0.01
+  - id: martial_xfylj
+    displayName: 玄风游龙诀
+        flatQiBase: 2
+    flatGoldBase: 0.1
+    flatPowerBase: 0.35
+    flatGrowth: 1.33
+    pctQiBase: 0.0025
+    pctGoldBase: 0.0005
+    pctPowerBase: 0.001
+    pctGrowth: 1.17
+    goldCostBase: 80
+    qiCostBase: 45
+    costGrowth: 1.34
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.03
+      goldPct: 0.007
+      powerPct: 0.012
+  - id: martial_fj
+    displayName: 焚诀
+        flatQiBase: 3.5
+    flatGoldBase: 0.18
+    flatPowerBase: 0.6
+    flatGrowth: 1.34
+    pctQiBase: 0.003
+    pctGoldBase: 0.0007
+    pctPowerBase: 0.0015
+    pctGrowth: 1.19
+    goldCostBase: 150
+    qiCostBase: 90
+    costGrowth: 1.35
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.04
+      goldPct: 0.01
+      powerPct: 0.015
+  - id: martial_qthlj
+    displayName: 青天化龙诀
+        flatQiBase: 5.5
+    flatGoldBase: 0.25
+    flatPowerBase: 1.1
+    flatGrowth: 1.35
+    pctQiBase: 0.0038
+    pctGoldBase: 0.001
+    pctPowerBase: 0.002
+    pctGrowth: 1.2
+    goldCostBase: 280
+    qiCostBase: 150
+    costGrowth: 1.36
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.05
+      goldPct: 0.012
+      powerPct: 0.02
+  - id: martial_drlt
+    displayName: 大日雷体
+        flatQiBase: 8
+    flatGoldBase: 0.35
+    flatPowerBase: 1.8
+    flatGrowth: 1.36
+    pctQiBase: 0.0045
+    pctGoldBase: 0.0012
+    pctPowerBase: 0.0028
+    pctGrowth: 1.21
+    goldCostBase: 600
+    qiCostBase: 320
+    costGrowth: 1.37
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.06
+      goldPct: 0.015
+      powerPct: 0.026
+  - id: martial_wxxmj
+    displayName: 无相玄冥经
+        flatQiBase: 12
+    flatGoldBase: 0.45
+    flatPowerBase: 2.6
+    flatGrowth: 1.37
+    pctQiBase: 0.0055
+    pctGoldBase: 0.0015
+    pctPowerBase: 0.0032
+    pctGrowth: 1.22
+    goldCostBase: 1200
+    qiCostBase: 520
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.07
+      goldPct: 0.018
+      powerPct: 0.03
+  - id: martial_lkdgp
+    displayName: 裂空斗罡篇
+        flatQiBase: 18
+    flatGoldBase: 0.6
+    flatPowerBase: 3.8
+    flatGrowth: 1.38
+    pctQiBase: 0.0065
+    pctGoldBase: 0.0018
+    pctPowerBase: 0.004
+    pctGrowth: 1.23
+    goldCostBase: 2600
+    qiCostBase: 900
+    costGrowth: 1.39
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.08
+      goldPct: 0.02
+      powerPct: 0.036
+  - id: martial_jyscp
+    displayName: 九曜星辰谱
+        flatQiBase: 26
+    flatGoldBase: 0.85
+    flatPowerBase: 5.6
+    flatGrowth: 1.39
+    pctQiBase: 0.0075
+    pctGoldBase: 0.0022
+    pctPowerBase: 0.005
+    pctGrowth: 1.24
+    goldCostBase: 5200
+    qiCostBase: 1600
+    costGrowth: 1.4
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.09
+      goldPct: 0.024
+      powerPct: 0.042
+  - id: martial_yqhss
+    displayName: 一气化三清
+        flatQiBase: 38
+    flatGoldBase: 1.2
+    flatPowerBase: 8.3
+    flatGrowth: 1.4
+    pctQiBase: 0.0085
+    pctGoldBase: 0.0028
+    pctPowerBase: 0.0065
+    pctGrowth: 1.25
+    goldCostBase: 9000
+    qiCostBase: 2600
+    costGrowth: 1.42
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.11
+      goldPct: 0.028
+      powerPct: 0.05
+  - id: martial_txdij
+    displayName: 太虚帝印经
+        flatQiBase: 60
+    flatGoldBase: 1.8
+    flatPowerBase: 12
+    flatGrowth: 1.42
+    pctQiBase: 0.01
+    pctGoldBase: 0.0035
+    pctPowerBase: 0.0085
+    pctGrowth: 1.27
+    goldCostBase: 20000
+    qiCostBase: 4200
+    costGrowth: 1.45
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.15
+      goldPct: 0.03
+      powerPct: 0.06
+  battleArtSkills:
+  - id: battle_yylz
+    displayName: 炎影游龙掌
+    description: 烈焰游龙缠臂爆裂战斗力，同时带来少量修炼效率。
+    flatQiBase: 0.6
+    flatGoldBase: 0.08
+    flatPowerBase: 12
+    flatGrowth: 1.34
+    pctQiBase: 0.0004
+    pctGoldBase: 0.0002
+    pctPowerBase: 0.0018
+    pctGrowth: 1.17
+    goldCostBase: 35
+    qiCostBase: 60
+    costGrowth: 1.34
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 120
+      qiPct: 0.01
+      goldPct: 0.003
+      powerPct: 0.02
+  - id: battle_kssyq
+    displayName: 狂狮碎岳拳
+    description: 狂狮咆哮轰碎岳岭，瞬间激发战斗潜力。
+    flatQiBase: 0.9
+    flatGoldBase: 0.12
+    flatPowerBase: 22
+    flatGrowth: 1.35
+    pctQiBase: 0.0005
+    pctGoldBase: 0.00025
+    pctPowerBase: 0.0024
+    pctGrowth: 1.18
+    goldCostBase: 90
+    qiCostBase: 120
+    costGrowth: 1.35
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 220
+      qiPct: 0.012
+      goldPct: 0.004
+      powerPct: 0.025
+  - id: battle_bawltf
+    displayName: 霸王裂天斧
+    description: 霸道斧芒撕裂长空，持续堆叠巨量战力。
+    flatQiBase: 1.4
+    flatGoldBase: 0.18
+    flatPowerBase: 38
+    flatGrowth: 1.36
+    pctQiBase: 0.00065
+    pctGoldBase: 0.0003
+    pctPowerBase: 0.0032
+    pctGrowth: 1.19
+    goldCostBase: 180
+    qiCostBase: 220
+    costGrowth: 1.36
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 320
+      qiPct: 0.014
+      goldPct: 0.005
+      powerPct: 0.03
+  - id: battle_lgpzz
+    displayName: 雷罡破星斩
+    description: 雷罡贯体劈落星辰，带来强势爆发。
+    flatQiBase: 2.1
+    flatGoldBase: 0.24
+    flatPowerBase: 60
+    flatGrowth: 1.36
+    pctQiBase: 0.0008
+    pctGoldBase: 0.00036
+    pctPowerBase: 0.0045
+    pctGrowth: 1.2
+    goldCostBase: 320
+    qiCostBase: 420
+    costGrowth: 1.37
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 450
+      qiPct: 0.016
+      goldPct: 0.006
+      powerPct: 0.036
+  - id: battle_xcyls
+    displayName: 星辰陨落术
+    description: 星火坠世兼顾财富，持续加强战斗力。
+    flatQiBase: 3.2
+    flatGoldBase: 0.32
+    flatPowerBase: 95
+    flatGrowth: 1.37
+    pctQiBase: 0.001
+    pctGoldBase: 0.00045
+    pctPowerBase: 0.0058
+    pctGrowth: 1.21
+    goldCostBase: 600
+    qiCostBase: 820
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 600
+      qiPct: 0.018
+      goldPct: 0.007
+      powerPct: 0.042
+  - id: battle_qhfyj
+    displayName: 青凰焚羽诀
+    description: 青凰羽焰环身，稳步提升战增与金增。
+    flatQiBase: 4.8
+    flatGoldBase: 0.42
+    flatPowerBase: 140
+    flatGrowth: 1.38
+    pctQiBase: 0.0013
+    pctGoldBase: 0.00055
+    pctPowerBase: 0.0072
+    pctGrowth: 1.22
+    goldCostBase: 1100
+    qiCostBase: 1600
+    costGrowth: 1.39
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 780
+      qiPct: 0.02
+      goldPct: 0.008
+      powerPct: 0.048
+  - id: battle_jxlyp
+    displayName: 九霄龙吟破
+    description: 龙吟九霄之势，令战场爆发成倍叠加。
+    flatQiBase: 6.5
+    flatGoldBase: 0.55
+    flatPowerBase: 200
+    flatGrowth: 1.39
+    pctQiBase: 0.0016
+    pctGoldBase: 0.0007
+    pctPowerBase: 0.009
+    pctGrowth: 1.23
+    goldCostBase: 2000
+    qiCostBase: 3000
+    costGrowth: 1.4
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 980
+      qiPct: 0.022
+      goldPct: 0.009
+      powerPct: 0.055
+  - id: battle_shzjq
+    displayName: 神凰镇界枪
+    description: 神凰之枪镇压疆域，并牵引财气加身。
+    flatQiBase: 8.8
+    flatGoldBase: 0.72
+    flatPowerBase: 280
+    flatGrowth: 1.4
+    pctQiBase: 0.0019
+    pctGoldBase: 0.00085
+    pctPowerBase: 0.0115
+    pctGrowth: 1.23
+    goldCostBase: 3600
+    qiCostBase: 5200
+    costGrowth: 1.41
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 1200
+      qiPct: 0.024
+      goldPct: 0.01
+      powerPct: 0.062
+  - id: battle_txjmz
+    displayName: 太虚寂灭掌
+    description: 寂灭掌意吞吐之间打穿群敌，兼顾修炼。
+    flatQiBase: 12.5
+    flatGoldBase: 0.95
+    flatPowerBase: 380
+    flatGrowth: 1.41
+    pctQiBase: 0.0023
+    pctGoldBase: 0.001
+    pctPowerBase: 0.014
+    pctGrowth: 1.24
+    goldCostBase: 6200
+    qiCostBase: 9000
+    costGrowth: 1.42
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 1500
+      qiPct: 0.026
+      goldPct: 0.011
+      powerPct: 0.07
+  - id: battle_dyfts
+    displayName: 帝焱覆天式
+    description: 帝焱席卷覆天之势，最终极战斗秘技。
+    flatQiBase: 18
+    flatGoldBase: 1.3
+    flatPowerBase: 520
+    flatGrowth: 1.42
+    pctQiBase: 0.0028
+    pctGoldBase: 0.0012
+    pctPowerBase: 0.017
+    pctGrowth: 1.25
+    goldCostBase: 10000
+    qiCostBase: 15000
+    costGrowth: 1.44
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 1900
+      qiPct: 0.03
+      goldPct: 0.012
+      powerPct: 0.08
+  unlockMartialAtStageIndex: 0
+  unlockMartialAtSubLevel: 2
+  unlockBattleArtAtStageIndex: 0
+  unlockBattleArtAtSubLevel: 4
+  unlockFlameAtStageIndex: 2
+  unlockFlameAtSubLevel: 1
+  legacyConversionRatio: 0.3
+  sectQiPctPerLevel: 0.02
+  sectUpgradeGoldBase: 100
+  sectUpgradeGoldGrowth: 1.3
+  unlockSectAtStageIndex: 4
+  unlockSectAtSubLevel: 1
+  sectSkills:
+  - id: sect_qmwm
+    displayName: 青木外门
+    description: 青木外门敛财固本，庇护外门弟子积累底蕴。
+    flatQiBase: 24
+    flatGoldBase: 1
+    flatPowerBase: 18
+    flatGrowth: 1.36
+    pctQiBase: 0.005
+    pctGoldBase: 0.0014
+    pctPowerBase: 0.0012
+    pctGrowth: 1.21
+    goldCostBase: 1200
+    qiCostBase: 900
+    costGrowth: 1.37
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.07
+      goldPct: 0.028
+      powerPct: 0.012
+  - id: sect_cynm
+    displayName: 赤炎内门
+    description: 赤炎内门烈阵淬体，激发战阵破敌之势。
+    flatQiBase: 34
+    flatGoldBase: 1.3
+    flatPowerBase: 30
+    flatGrowth: 1.37
+    pctQiBase: 0.0058
+    pctGoldBase: 0.0016
+    pctPowerBase: 0.002
+    pctGrowth: 1.22
+    goldCostBase: 2000
+    qiCostBase: 1500
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.08
+      goldPct: 0.03
+      powerPct: 0.016
+  - id: sect_txhf
+    displayName: 太玄护法
+    description: 太玄护法把守灵脉，让宗门气海稳步扩张。
+    flatQiBase: 45
+    flatGoldBase: 1.6
+    flatPowerBase: 45
+    flatGrowth: 1.38
+    pctQiBase: 0.0066
+    pctGoldBase: 0.0018
+    pctPowerBase: 0.0028
+    pctGrowth: 1.23
+    goldCostBase: 3200
+    qiCostBase: 2400
+    costGrowth: 1.39
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.09
+      goldPct: 0.034
+      powerPct: 0.02
+  - id: sect_zyt
+    displayName: 镇岳堂
+    description: 镇岳堂布阵化山，引动斗气与金脉共鸣。
+    flatQiBase: 60
+    flatGoldBase: 2.1
+    flatPowerBase: 65
+    flatGrowth: 1.38
+    pctQiBase: 0.0075
+    pctGoldBase: 0.0021
+    pctPowerBase: 0.0036
+    pctGrowth: 1.235
+    goldCostBase: 4800
+    qiCostBase: 3600
+    costGrowth: 1.4
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.1
+      goldPct: 0.038
+      powerPct: 0.024
+  - id: sect_qxzl
+    displayName: 七星长老
+    description: 七星长老掌控财权，为宗门输送长久财富。
+    flatQiBase: 80
+    flatGoldBase: 2.6
+    flatPowerBase: 90
+    flatGrowth: 1.39
+    pctQiBase: 0.0085
+    pctGoldBase: 0.0025
+    pctPowerBase: 0.0046
+    pctGrowth: 1.24
+    goldCostBase: 6800
+    qiCostBase: 5200
+    costGrowth: 1.41
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.11
+      goldPct: 0.042
+      powerPct: 0.028
+  - id: sect_lxft
+    displayName: 龙象法坛
+    description: 龙象法坛祭炼灵药，使吸纳与战力齐头并进。
+    flatQiBase: 105
+    flatGoldBase: 3.3
+    flatPowerBase: 120
+    flatGrowth: 1.39
+    pctQiBase: 0.0096
+    pctGoldBase: 0.0029
+    pctPowerBase: 0.0057
+    pctGrowth: 1.245
+    goldCostBase: 9500
+    qiCostBase: 7200
+    costGrowth: 1.42
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.12
+      goldPct: 0.046
+      powerPct: 0.033
+  - id: sect_tgtz
+    displayName: 天罡堂主
+    description: 天罡堂主号令诸峰，普惠各路弟子资源。
+    flatQiBase: 138
+    flatGoldBase: 4.2
+    flatPowerBase: 160
+    flatGrowth: 1.4
+    pctQiBase: 0.0108
+    pctGoldBase: 0.0033
+    pctPowerBase: 0.0069
+    pctGrowth: 1.25
+    goldCostBase: 13000
+    qiCostBase: 9800
+    costGrowth: 1.43
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.13
+      goldPct: 0.05
+      powerPct: 0.038
+  - id: sect_xtts
+    displayName: 玄天太上
+    description: 玄天太上亲赐秘藏，金斗齐升并稳固根基。
+    flatQiBase: 180
+    flatGoldBase: 5.4
+    flatPowerBase: 215
+    flatGrowth: 1.41
+    pctQiBase: 0.012
+    pctGoldBase: 0.0037
+    pctPowerBase: 0.0082
+    pctGrowth: 1.26
+    goldCostBase: 17500
+    qiCostBase: 13200
+    costGrowth: 1.44
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.14
+      goldPct: 0.055
+      powerPct: 0.044
+  - id: sect_szzj
+    displayName: 圣宗掌教
+    description: 圣宗掌教亲授密籙，令宗门战力层层叠加。
+    flatQiBase: 235
+    flatGoldBase: 7
+    flatPowerBase: 290
+    flatGrowth: 1.42
+    pctQiBase: 0.0135
+    pctGoldBase: 0.0042
+    pctPowerBase: 0.0098
+    pctGrowth: 1.27
+    goldCostBase: 23000
+    qiCostBase: 17500
+    costGrowth: 1.45
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.16
+      goldPct: 0.06
+      powerPct: 0.052
+  - id: sect_wjdz
+    displayName: 玄渊道主
+    description: 玄渊道主传下终极法旨，全面爆发所有增幅。
+    flatQiBase: 310
+    flatGoldBase: 8.8
+    flatPowerBase: 380
+    flatGrowth: 1.43
+    pctQiBase: 0.0155
+    pctGoldBase: 0.0048
+    pctPowerBase: 0.0115
+    pctGrowth: 1.28
+    goldCostBase: 30000
+    qiCostBase: 23000
+    costGrowth: 1.46
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.18
+      goldPct: 0.07
+      powerPct: 0.06
+  unlockTitleAtStageIndex: 7
+  unlockTitleAtSubLevel: 1
+  titleSkills:
+  - id: title_blcz
+    displayName: 百炼成尊
+    description: 刚入斗尊，百炼成尊令战力与吸纳并进。
+    flatQiBase: 6
+    flatGoldBase: 0.25
+    flatPowerBase: 60
+    flatGrowth: 1.37
+    pctQiBase: 0.0015
+    pctGoldBase: 0.0004
+    pctPowerBase: 0.0045
+    pctGrowth: 1.22
+    goldCostBase: 3200
+    qiCostBase: 2100
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.02
+      goldPct: 0.008
+      powerPct: 0.04
+  - id: title_dtsx
+    displayName: 丹塔首席
+    description: 丹塔首席调度丹田财源，金钱收益大涨。
+    flatQiBase: 8
+    flatGoldBase: 0.32
+    flatPowerBase: 85
+    flatGrowth: 1.375
+    pctQiBase: 0.0019
+    pctGoldBase: 0.0005
+    pctPowerBase: 0.0052
+    pctGrowth: 1.225
+    goldCostBase: 4500
+    qiCostBase: 3000
+    costGrowth: 1.39
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.024
+      goldPct: 0.009
+      powerPct: 0.045
+  - id: title_lzxy
+    displayName: 力镇星陨
+    description: 力镇星陨副本，星河之力护体。
+    flatQiBase: 11
+    flatGoldBase: 0.4
+    flatPowerBase: 120
+    flatGrowth: 1.38
+    pctQiBase: 0.0023
+    pctGoldBase: 0.0006
+    pctPowerBase: 0.0062
+    pctGrowth: 1.23
+    goldCostBase: 6000
+    qiCostBase: 4200
+    costGrowth: 1.4
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.028
+      goldPct: 0.011
+      powerPct: 0.052
+  - id: title_szts
+    displayName: 十转通圣
+    description: 十转大成通向斗圣，全面拓展上限。
+    flatQiBase: 15
+    flatGoldBase: 0.5
+    flatPowerBase: 170
+    flatGrowth: 1.385
+    pctQiBase: 0.0028
+    pctGoldBase: 0.00075
+    pctPowerBase: 0.0074
+    pctGrowth: 1.235
+    goldCostBase: 8200
+    qiCostBase: 5600
+    costGrowth: 1.41
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.032
+      goldPct: 0.013
+      powerPct: 0.06
+  - id: title_wxmk
+    displayName: 万象铭刻
+    description: 万象铭刻刻印三系增益。
+    flatQiBase: 20
+    flatGoldBase: 0.65
+    flatPowerBase: 230
+    flatGrowth: 1.39
+    pctQiBase: 0.0034
+    pctGoldBase: 0.0009
+    pctPowerBase: 0.0087
+    pctGrowth: 1.24
+    goldCostBase: 11000
+    qiCostBase: 7600
+    costGrowth: 1.415
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.036
+      goldPct: 0.015
+      powerPct: 0.07
+  - id: title_zwjt
+    displayName: 诸武精通
+    description: 武学、斗技、异火成就诸武精通。
+    flatQiBase: 26
+    flatGoldBase: 0.85
+    flatPowerBase: 310
+    flatGrowth: 1.395
+    pctQiBase: 0.0041
+    pctGoldBase: 0.0011
+    pctPowerBase: 0.0105
+    pctGrowth: 1.245
+    goldCostBase: 15000
+    qiCostBase: 10200
+    costGrowth: 1.42
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.04
+      goldPct: 0.017
+      powerPct: 0.082
+  - id: title_dyywh
+    displayName: 帝炎御万火
+    description: 御使帝炎与万火，吞吐能力暴涨。
+    flatQiBase: 34
+    flatGoldBase: 1.05
+    flatPowerBase: 410
+    flatGrowth: 1.4
+    pctQiBase: 0.0049
+    pctGoldBase: 0.0013
+    pctPowerBase: 0.0128
+    pctGrowth: 1.25
+    goldCostBase: 19500
+    qiCostBase: 13500
+    costGrowth: 1.425
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.045
+      goldPct: 0.019
+      powerPct: 0.095
+  - id: title_wgyd
+    displayName: 万古一帝
+    description: 初登斗帝，万古一帝威压随行。
+    flatQiBase: 44
+    flatGoldBase: 1.3
+    flatPowerBase: 540
+    flatGrowth: 1.405
+    pctQiBase: 0.0058
+    pctGoldBase: 0.0016
+    pctPowerBase: 0.0155
+    pctGrowth: 1.255
+    goldCostBase: 25000
+    qiCostBase: 18000
+    costGrowth: 1.43
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.05
+      goldPct: 0.022
+      powerPct: 0.11
+  - id: title_xydj
+    displayName: 玄渊道君
+    description: 玄渊道韵护持，平衡吸纳与战力。
+    flatQiBase: 58
+    flatGoldBase: 1.6
+    flatPowerBase: 700
+    flatGrowth: 1.41
+    pctQiBase: 0.0068
+    pctGoldBase: 0.002
+    pctPowerBase: 0.019
+    pctGrowth: 1.26
+    goldCostBase: 32000
+    qiCostBase: 24000
+    costGrowth: 1.44
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.056
+      goldPct: 0.025
+      powerPct: 0.13
+  - id: title_dqjd
+    displayName: 斗气绝颠
+    description: 斗气之巅的最终封号，全面激发所有增幅。
+    flatQiBase: 75
+    flatGoldBase: 2
+    flatPowerBase: 900
+    flatGrowth: 1.42
+    pctQiBase: 0.008
+    pctGoldBase: 0.0025
+    pctPowerBase: 0.023
+    pctGrowth: 1.27
+    goldCostBase: 42000
+    qiCostBase: 32000
+    costGrowth: 1.45
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.062
+      goldPct: 0.028
+      powerPct: 0.15
+  unlockInheritanceAtStageIndex: 1
+  unlockInheritanceAtSubLevel: 3
+  inheritanceSkills:
+  - id: inherit_qingli
+    displayName: 青黎家学
+    description: 家族先贤整理的《青黎家学》开篇，专为斗者稳固根基与锻造初始斗骨。
+    flatQiBase: 5
+    flatGoldBase: 0.18
+    flatPowerBase: 45
+    flatGrowth: 1.34
+    pctQiBase: 0.0016
+    pctGoldBase: 0.00035
+    pctPowerBase: 0.0038
+    pctGrowth: 1.22
+    goldCostBase: 1500
+    qiCostBase: 1100
+    costGrowth: 1.36
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.02
+      goldPct: 0.008
+      powerPct: 0.032
+  - id: inherit_fanyang
+    displayName: 焚阳支脉
+    description: 炽焰在经络游走，使斗气如火流淌、战意连绵不绝。
+    flatQiBase: 9
+    flatGoldBase: 0.28
+    flatPowerBase: 75
+    flatGrowth: 1.345
+    pctQiBase: 0.002
+    pctGoldBase: 0.00045
+    pctPowerBase: 0.0048
+    pctGrowth: 1.225
+    goldCostBase: 2300
+    qiCostBase: 1700
+    costGrowth: 1.365
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.024
+      goldPct: 0.009
+      powerPct: 0.038
+  - id: inherit_tianfeng
+    displayName: 天凤血裔
+    description: 接受天凤羽灵洗礼后，灵火在丹田静燃，既守护斗气也滋养财脉。
+    flatQiBase: 14
+    flatGoldBase: 0.38
+    flatPowerBase: 120
+    flatGrowth: 1.35
+    pctQiBase: 0.0025
+    pctGoldBase: 0.00055
+    pctPowerBase: 0.0059
+    pctGrowth: 1.23
+    goldCostBase: 3200
+    qiCostBase: 2400
+    costGrowth: 1.37
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.028
+      goldPct: 0.0105
+      powerPct: 0.045
+  - id: inherit_zhenlong
+    displayName: 真龙骨脉
+    description: 封存的龙纹苏醒，让修者冲击瓶颈更从容，战场上亦多一分龙吟凶性。
+    flatQiBase: 22
+    flatGoldBase: 0.52
+    flatPowerBase: 190
+    flatGrowth: 1.355
+    pctQiBase: 0.0032
+    pctGoldBase: 0.0007
+    pctPowerBase: 0.0074
+    pctGrowth: 1.235
+    goldCostBase: 4500
+    qiCostBase: 3400
+    costGrowth: 1.375
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.032
+      goldPct: 0.012
+      powerPct: 0.054
+  - id: inherit_xuanhuang
+    displayName: 远古玄皇血
+    description: 玄皇血印重回，闭关时天地灵气自会汇聚，连离线储能也愈发厚重。
+    flatQiBase: 32
+    flatGoldBase: 0.7
+    flatPowerBase: 280
+    flatGrowth: 1.36
+    pctQiBase: 0.004
+    pctGoldBase: 0.00085
+    pctPowerBase: 0.0092
+    pctGrowth: 1.24
+    goldCostBase: 6200
+    qiCostBase: 4700
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.036
+      goldPct: 0.014
+      powerPct: 0.065
+  - id: inherit_liuyun
+    displayName: 流云散修札
+    description: 散修笔札详述如何在荒野中汲取灵气，并整理突破路上的心得。
+    flatQiBase: 32
+    flatGoldBase: 0.7
+    flatPowerBase: 280
+    flatGrowth: 1.36
+    pctQiBase: 0.004
+    pctGoldBase: 0.00085
+    pctPowerBase: 0.0092
+    pctGrowth: 1.24
+    goldCostBase: 6200
+    qiCostBase: 4700
+    costGrowth: 1.38
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.036
+      goldPct: 0.014
+      powerPct: 0.065
+  - id: inherit_tiangang
+    displayName: 天罡剑阙秘卷
+    description: 秘卷记载剑阙调动斗技脉络的方法，遵循其式可让刀剑功法更顺手。
+    flatQiBase: 45
+    flatGoldBase: 0.92
+    flatPowerBase: 390
+    flatGrowth: 1.365
+    pctQiBase: 0.0049
+    pctGoldBase: 0.00105
+    pctPowerBase: 0.0112
+    pctGrowth: 1.245
+    goldCostBase: 8300
+    qiCostBase: 6300
+    costGrowth: 1.385
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.041
+      goldPct: 0.016
+      powerPct: 0.078
+  - id: inherit_jiuxing
+    displayName: 九星塔残页
+    description: 陨落强者以星辰炼化斗气，其残页还能引动财脉与储能暴击。
+    flatQiBase: 62
+    flatGoldBase: 1.2
+    flatPowerBase: 540
+    flatGrowth: 1.37
+    pctQiBase: 0.0059
+    pctGoldBase: 0.0013
+    pctPowerBase: 0.0136
+    pctGrowth: 1.25
+    goldCostBase: 11000
+    qiCostBase: 8400
+    costGrowth: 1.39
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.046
+      goldPct: 0.0185
+      powerPct: 0.095
+  - id: inherit_cangqiong
+    displayName: 苍穹斗圣烙印
+    description: 烙印凝聚斗圣意志，令跨界时的感悟更完整地化作永恒力量。
+    flatQiBase: 82
+    flatGoldBase: 1.55
+    flatPowerBase: 730
+    flatGrowth: 1.375
+    pctQiBase: 0.0072
+    pctGoldBase: 0.0016
+    pctPowerBase: 0.0164
+    pctGrowth: 1.255
+    goldCostBase: 14500
+    qiCostBase: 11000
+    costGrowth: 1.395
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.052
+      goldPct: 0.021
+      powerPct: 0.11
+  - id: inherit_manyu
+    displayName: 万域帝魂传承
+    description: 帝魂残念将万界斗气、金脉与战意刻入血骨，终境之时得到乘算赐福。
+    flatQiBase: 140
+    flatGoldBase: 2.6
+    flatPowerBase: 1300
+    flatGrowth: 1.385
+    pctQiBase: 0.0105
+    pctGoldBase: 0.0024
+    pctPowerBase: 0.023
+    pctGrowth: 1.265
+    goldCostBase: 25000
+    qiCostBase: 19000
+    costGrowth: 1.405
+    maxLevel: 10
+    masteryBonus:
+      qiFlat: 0
+      goldFlat: 0
+      powerFlat: 0
+      qiPct: 0.065
+      goldPct: 0.028
+      powerPct: 0.16
